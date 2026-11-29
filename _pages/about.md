@@ -25,7 +25,7 @@ My research focuses on natural language processing and machine learning. My rese
 
 ## Publications
 
-*First-author papers are marked with an asterisk.*
+*First-author publications are listed first.*
 
 1. *SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.*  
    Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv, 2025.
@@ -45,7 +45,7 @@ My research focuses on natural language processing and machine learning. My rese
 6. Composing Parameter-Efficient Modules with Arithmetic Operations.  
    Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He. NeurIPS 2023.
 
-## Skills
+## Skills and Research Interests
 
 - Natural Language Processing
 - Machine Learning
